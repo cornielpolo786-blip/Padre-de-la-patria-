@@ -1,0 +1,19 @@
+/* Base style from your instructions */
+.contenedor {
+  background-color: lightblue;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px; /* Adds space between the boxes */
+  border: 2px solid #333; /* Basic border */
+  align-items: center; 
+}
+
+/* Different Colors */
+.coral {
+  background-color: lightcoral;
+}
+
+.lime {
+  background-color: lightblue;
+  border: 5px dashed red; /* A different border style */
+}
